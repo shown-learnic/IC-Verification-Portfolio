@@ -63,9 +63,7 @@ endclass
         apb_vif.slv_cb.Pready <= 1'b0;
         nready_cnt--;
         @(apb_vif.slv_cb);
-
       end
-
 
     if(apb_vif.slv_cb.Pwrite) begin
       drive_write_pkt(pkt);

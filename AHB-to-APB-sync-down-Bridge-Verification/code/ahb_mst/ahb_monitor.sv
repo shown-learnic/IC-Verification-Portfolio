@@ -61,8 +61,6 @@ endclass
 
             sample_data(pkt);
             h_port.write(pkt);
-            
-            //`uvm_info("PDataM", $sformatf(" Hreadyout= %h  Hwrite= %h Haddr= %h Hrdata= %h Hwdata= %h %0t",  pkt.Hreadyout,  pkt.Hwrite, pkt.Haddr, pkt.Hrdata, pkt.Hwdata, $time), UVM_LOW); 
             pkt = null;
           end
 
